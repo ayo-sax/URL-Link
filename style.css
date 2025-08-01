@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+QLD:wght@100..400&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+}
+
+nav ul{
+    
+}
+
+nav ul li{
+    display: inline;
+    margin: 10px;
+    padding: 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 13px;
+}
+
+nav div button{
+    background-color: hsl(180, 66%, 49%);
+    border: none;
+    border-radius: 8px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+nav div button a{
+    text-decoration: none;
+    color: white;
+}
+nav div .abba{
+    background-color: white;
+}
+
+nav div .abba a{
+    color: black;
+    text-decoration: none;
+    font-size: 13px;
+    padding-left: 3rem;
+}
+
+article{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2.5rem;
+    margin-left: 10.5rem;
+}
+
+article div h1{
+    font-size: 50px;
+    width: 80%;
+    font-family: "Playwrite AU QLD", cursive;
+}
+
+article div p{
+    font-size: 15px;
+    width: 70%;
+    line-height: 1.8rem;
+    margin-top: 1.3rem;
+    margin-bottom: 1.3rem;
+}
+
+article div button{
+    background-color: hsl(180, 66%, 49%);
+    border: none;
+    border-radius: 8px;
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+}
+
+article div button a{
+    text-decoration: none;
+    color: white;
+}
+
+article img{
+    width: 35rem;
+    margin-right: 10rem;
+    /* padding-left: 20rem; */
+}
+
+form{
+    align-items: center;
+    background-color: hsl(257, 27%, 26%);
+    margin-right: 40rem;
+    margin-left: 20rem;
+    padding-left: 6rem;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    margin-top: 5rem;
+}
+
+form input{
+    padding-right: 6rem;
+    padding-left: 1rem;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    margin-right: 5rem;
+    border-radius: 7px;
+}
+form button{
+    background-color: hsl(180, 66%, 49%);
+    border: none;
+    border-radius: 3px;
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+form button a{
+    text-decoration: none;
+    color: white;
+}
+
+header{
+    background-color: whitesmoke;
+    padding-top: 9rem;
+    padding-bottom: 6rem;
+}
+
+header .father{
+    text-align: center;
+}
+
+header .father h2{
+    font-size: 30px;
+    width: 80%;
+    padding-left: 23%;
+    font-family: "Bitcount Prop Single", system-ui;
+}
+
+header .father p{
+    font-size: 20px;
+    width: 78rem;
+    line-height: 2.5rem;
+    margin-top: 15px;
+    margin-bottom: 1.3rem;
+    padding-left: 35rem;
+}
+
+header .oppo{
+    display: flex;
+}
+
+header .oppo img{
+    background-color: purple;
+    padding: 1.5rem;
+    border-radius: 90px;
+    margin-left: 2rem;
+    margin-left: 2rem;
+    align-items: center;
+}
+
+header .oppo h2{
+    margin-left: 2rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    padding-left: 3rem;
+}
+
+header .oppo p{
+    font-size: 15px;
+    width: 25rem;
+    align-items: center;
+    gap: 30px;
+    padding-left: 5rem;
+}
+
+header .oppo .asdf{
+    background-color: white;
+    margin-left: 2rem;
+    padding-right: 1rem;
+    border-radius: 10px;
+    margin-bottom: 10rem;
+}
+
+header .oppo .ghjk{
+    background-color: white;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    margin-left: 3rem;
+    border-radius: 10px;
+}
+
+header .oppo .zxcv{
+    background-color: white;
+    margin-top: 10rem;
+    margin-left: 3rem;
+    border-radius: 10px;
+}
+
+section{
+    background-color: hsl(253, 20%, 18%);
+}
+
+section img{
+    width: 111rem;
+}
+
+section div h2{
+    color: white;
+    font-size: 30px;
+    width: 150%;
+    /* padding-left: 23%; */
+    align-items: center;
+    padding-left: 2rem;
+}
+
+section div button{
+    background-color: hsl(180, 66%, 49%);
+    border: none;
+    border-radius: 30px;
+    padding-left: 8rem;
+    padding-right: 8rem;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin-left: 6rem;
+    margin-top: 2rem; 
+}
+section div button a{
+    text-decoration: none;
+    color: white;
+}
